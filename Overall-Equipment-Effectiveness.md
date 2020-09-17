@@ -3,3 +3,4 @@ Overall equipment effectiveness is a measure of how well a manufacturing operati
 The measure can be divided in TCU, OEE3, OEE2 and OEE1. 
 
 TCU is unmannd time. 
+OEE is manned time.
