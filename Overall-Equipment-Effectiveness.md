@@ -5,3 +5,5 @@ The measure can be divided in TCU, OEE3, OEE2 and OEE1.
 TCU is unmannd time. 
 OEE3 is manned time.
 OEE1 is during production.
+
+BCO
